@@ -93,7 +93,7 @@ function NewCycleForm({
             </button>
             <span className={`block text-xs ${validStart ? 'text-muted' : 'text-bad'}`}>
               {validStart
-                ? `${namaHari(weekdayIso(startDate))}. Minggu 1–12: ${formatTanggal(startDate, { short: true })} – ${formatTanggal(cycleEndDate(startDate), { short: true })}. Evaluasi sampai ${formatTanggal(cycleRestEndDate(startDate), { short: true })}.`
+                ? `${namaHari(weekdayIso(startDate))}. Minggu 1 sampai 12: ${formatTanggal(startDate, { short: true })} sampai ${formatTanggal(cycleEndDate(startDate), { short: true })}. Evaluasi sampai ${formatTanggal(cycleRestEndDate(startDate), { short: true })}.`
                 : 'Tanggal tidak valid.'}
             </span>
           </label>

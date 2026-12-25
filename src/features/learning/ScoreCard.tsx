@@ -20,7 +20,7 @@ export function ScoreCard({
         <div>
           <p className="text-sm text-muted">{title}</p>
           <p className={`num mt-1 text-3xl font-semibold ${info?.text ?? 'text-muted'}`}>
-            {progress.score === null ? '–' : `${progress.score}%`}
+            {progress.score === null ? '-' : `${progress.score}%`}
           </p>
         </div>
         <div className="text-right text-sm">

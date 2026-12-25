@@ -19,7 +19,7 @@ const STATUS_CLASS: Record<CycleStatus, string> = {
 }
 
 function cycleRange(cycle: LearningCycle): string {
-  return `${formatTanggal(cycle.start_date, { short: true })} – ${formatTanggal(cycleEndDate(cycle.start_date), { short: true })}`
+  return `${formatTanggal(cycle.start_date, { short: true })} sampai ${formatTanggal(cycleEndDate(cycle.start_date), { short: true })}`
 }
 
 export default function RiwayatSiklusPage() {
@@ -124,7 +124,7 @@ function CycleList() {
                       <div>
                         <dt className="text-xs text-muted">Rata-rata skor</dt>
                         <dd className={`num font-semibold ${info?.text ?? 'text-muted'}`}>
-                          {s?.average == null ? '–' : `${s.average}%`}
+                          {s?.average == null ? '-' : `${s.average}%`}
                         </dd>
                       </div>
                       <div>

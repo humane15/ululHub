@@ -40,7 +40,7 @@ export function CycleEvaluation({
         <dl className="grid grid-cols-3 gap-3">
           <div className="rounded-xl bg-surface-2 px-3 py-2">
             <dt className="text-xs text-muted">Rata-rata skor</dt>
-            <dd className={`num text-xl font-semibold ${avg?.text ?? ''}`}>{stats.average === null ? '–' : `${stats.average}%`}</dd>
+            <dd className={`num text-xl font-semibold ${avg?.text ?? ''}`}>{stats.average === null ? '-' : `${stats.average}%`}</dd>
           </div>
           <div className="rounded-xl bg-surface-2 px-3 py-2">
             <dt className="text-xs text-muted">Taktik selesai</dt>
@@ -92,7 +92,7 @@ export function CycleEvaluation({
               <li key={i} className="py-2 text-sm">
                 <div className="flex justify-between gap-2">
                   <span className="font-medium">Minggu {i + 1}</span>
-                  <span className={`num ${info?.text ?? 'text-muted'}`}>{score === null ? '–' : `${score}%`}</span>
+                  <span className={`num ${info?.text ?? 'text-muted'}`}>{score === null ? '-' : `${score}%`}</span>
                 </div>
                 {review && (review.went_well || review.to_improve) && (
                   <div className="mt-1 space-y-0.5 text-xs text-muted">

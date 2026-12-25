@@ -80,7 +80,7 @@ export function TrackWeekCard({
           </label>
         ) : (
           <p className="min-w-0 flex-1 truncate text-xs text-muted">
-            Sumber: <span className="text-text">{week?.source || '–'}</span>
+            Sumber: <span className="text-text">{week?.source || '-'}</span>
           </p>
         )}
         {editing ? (

@@ -20,10 +20,10 @@ describe('executionScore', () => {
 })
 
 describe('scoreStatus', () => {
-  it('memakai batas 85 dan 60', () => {
+  it('memakai batas 70 dan 60', () => {
     expect(scoreStatus(100)).toBe('tercapai')
-    expect(scoreStatus(85)).toBe('tercapai')
-    expect(scoreStatus(84)).toBe('hampir')
+    expect(scoreStatus(70)).toBe('tercapai')
+    expect(scoreStatus(69)).toBe('hampir')
     expect(scoreStatus(60)).toBe('hampir')
     expect(scoreStatus(59)).toBe('di_bawah')
     expect(scoreStatus(0)).toBe('di_bawah')

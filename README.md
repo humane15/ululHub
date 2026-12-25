@@ -129,9 +129,9 @@ cepat **Catat pengeluaran**.
 - **Belajar**: siklus aktif dan minggu berjalan dipilih otomatis dari tanggal hari ini; pemilih minggu 1–12 dengan
   warna skor; minggu ke-13 menampilkan evaluasi siklus. Tanpa siklus aktif, muncul ajakan membuat siklus baru.
 - Setiap jalur punya topik, taktik (checklist), dan sumber yang bisa diedit langsung (tombol **Edit** di kartu).
-- **Skor eksekusi** = taktik selesai / total taktik minggu itu. Target 85%: hijau tercapai, kuning 60–84%, merah di bawahnya.
+- **Skor eksekusi** = taktik selesai / total taktik minggu itu. Target 70%: hijau tercapai, kuning 60 sampai 69%, merah di bawahnya.
 - **Review mingguan** menyimpan skor minggu itu beserta catatan.
-- **Grafik skor** 12 minggu dengan garis target 85%.
+- **Grafik skor** 12 minggu dengan garis target 70%.
 - **Siklus baru** (`/belajar/siklus-baru`): mulai kosong, salin struktur (jalur, jadwal, taktik tetap), atau salin
   lengkap (termasuk topik). Siklus aktif lama otomatis ditandai selesai, datanya tetap ada.
 - **Atur siklus** (`/belajar/atur`): nama, visi, jalur (warna, target, urutan), dan jadwal harian.

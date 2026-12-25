@@ -2,6 +2,16 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan versi memakai [SemVer](https://semver.org/lang/id/).
 
+## [Belum dirilis]
+
+### Diubah
+- Target skor eksekusi menjadi 70% (kuning 60 sampai 69%, merah di bawah 60%).
+- Teks halaman Belajar tidak lagi memakai tanda strip panjang.
+
+### Ditambahkan
+- `supabase/manual/siklus-7-cpns-2027.sql`: skrip sekali jalan yang menghapus semua siklus lama milik satu akun
+  dan membuat Siklus 7: CPNS 2027 (mulai 28 Des 2026).
+
 ## [0.8.0] - 2026-10-12
 
 ### Ditambahkan

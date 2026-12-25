@@ -131,6 +131,17 @@ describe('siklus 12 Week Year', () => {
     expect(cyclePosition(s, '2028-02-29')).toEqual({ kind: 'minggu', week: 9 })
   })
 
+  it('Siklus 7 (CPNS 2027): mulai 28 Des 2026, selesai 21 Mar 2027, evaluasi sampai 28 Mar', () => {
+    const s = '2026-12-28'
+    expect(isMonday(s)).toBe(true)
+    expect(cycleEndDate(s)).toBe('2027-03-21')
+    expect(cycleRestEndDate(s)).toBe('2027-03-28')
+    expect(cycleWeekRange(s, 13)).toEqual({ start: '2027-03-22', end: '2027-03-28' })
+    expect(cyclePosition(s, '2026-12-25')).toEqual({ kind: 'belum_mulai', daysUntilStart: 3 })
+    expect(cyclePosition(s, '2027-01-03')).toEqual({ kind: 'minggu', week: 1 })
+    expect(cyclePosition(s, '2027-03-22')).toEqual({ kind: 'evaluasi' })
+  })
+
   it('menolak nomor minggu di luar 1..13', () => {
     expect(() => cycleWeekRange(start, 0)).toThrow(RangeError)
     expect(() => cycleWeekRange(start, 14)).toThrow(RangeError)

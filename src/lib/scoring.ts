@@ -1,4 +1,4 @@
-export const TARGET_SCORE = 85
+export const TARGET_SCORE = 70
 export const NEAR_SCORE = 60
 
 export type ScoreStatus = 'tercapai' | 'hampir' | 'di_bawah'
@@ -12,7 +12,7 @@ export function executionScore(done: number, total: number): number | null {
   return Math.round((done * 100) / total)
 }
 
-/** tercapai >= 85, hampir 60..84, di_bawah < 60. */
+/** tercapai >= 70, hampir 60..69, di_bawah < 60. */
 export function scoreStatus(score: number): ScoreStatus {
   if (score >= TARGET_SCORE) return 'tercapai'
   if (score >= NEAR_SCORE) return 'hampir'

@@ -34,7 +34,7 @@ function positionText(cycle: LearningCycle, position: CyclePosition): string {
       return `Mulai ${namaHari(1)}, ${formatTanggal(cycle.start_date)} (${position.daysUntilStart} hari lagi)`
     case 'minggu': {
       const { start, end } = cycleWeekRange(cycle.start_date, position.week)
-      return `Minggu ${position.week} dari 12 · ${formatTanggal(start, { short: true })} – ${formatTanggal(end, { short: true })}`
+      return `Minggu ${position.week} dari 12 · ${formatTanggal(start, { short: true })} sampai ${formatTanggal(end, { short: true })}`
     }
     case 'evaluasi':
       return 'Minggu ke-13: evaluasi dan istirahat'
@@ -45,7 +45,7 @@ function positionText(cycle: LearningCycle, position: CyclePosition): string {
 
 function weekRangeText(start: ISODate, week: number): string {
   const range = cycleWeekRange(start, week)
-  return `${formatTanggal(range.start, { short: true })} – ${formatTanggal(range.end, { short: true })}`
+  return `${formatTanggal(range.start, { short: true })} sampai ${formatTanggal(range.end, { short: true })}`
 }
 
 export default function BelajarPage() {
